@@ -1,0 +1,5 @@
+{
+	"items": [
+		{"name": "TRMNL_C_KINDLE", "priority": 1, "action": "./trmnl_c_kindle"}
+	]
+}
